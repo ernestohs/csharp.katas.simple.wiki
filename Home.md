@@ -5,3 +5,5 @@
 2. [[FizzBuzz]]
 
 3. [[LeapYear]]
+
+4. [[Palindrome-detection]]
