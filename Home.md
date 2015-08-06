@@ -7,3 +7,6 @@
 3. [[LeapYear]]
 
 4. [[Palindrome-detection]]
+
+5. [[Perfect-numbers]]
+
