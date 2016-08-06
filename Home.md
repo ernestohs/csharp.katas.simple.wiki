@@ -10,3 +10,5 @@
 
 5. [[Perfect-numbers]]
 
+6. [[Run-length encoding]]
+
